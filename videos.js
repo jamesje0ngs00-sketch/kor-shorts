@@ -1,5 +1,19 @@
 window.VIDEOS = [
  {
+  "id": "GDpwrzREvzQ",
+  "raw": "컴퓨터가 버벅일 때, 안에서 벌어지는 일 #교양 #상식 #가상메모리",
+  "type": "비문학",
+  "title": "컴퓨터가 버벅일 때, 안에서 벌어지는 일",
+  "field": "과학",
+  "source": "2027 수능 10~13",
+  "exam": "2027 수능",
+  "items": "10~13",
+  "author": null,
+  "work": null,
+  "date": "2026-12-01",
+  "order": 0
+ },
+ {
   "id": "DizleRGCvYc",
   "raw": "조성기, 「창선감의록」",
   "type": "문학",
@@ -13,7 +27,7 @@ window.VIDEOS = [
   "era": null,
   "question": null,
   "date": "2026-11-25",
-  "order": 0
+  "order": 1
  },
  {
   "id": "t9bSnGsSEJs",
@@ -27,7 +41,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-11-12",
-  "order": 1
+  "order": 2
  },
  {
   "id": "En-seeHE_cw",
@@ -43,7 +57,7 @@ window.VIDEOS = [
   "era": null,
   "question": null,
   "date": "2026-11-10",
-  "order": 2
+  "order": 3
  },
  {
   "id": "WNOM2LGDK4Q",
@@ -59,7 +73,7 @@ window.VIDEOS = [
   "era": null,
   "question": null,
   "date": "2026-11-04",
-  "order": 3
+  "order": 4
  },
  {
   "id": "AzgvfqYUCrE",
@@ -75,7 +89,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": null,
   "date": "2026-11-03",
-  "order": 4
+  "order": 5
  },
  {
   "id": "cQq8PIY0U-w",
@@ -89,7 +103,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-11-03",
-  "order": 5
+  "order": 6
  },
  {
   "id": "QCqu4rJJOjA",
@@ -103,7 +117,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-11-03",
-  "order": 6
+  "order": 7
  },
  {
   "id": "utDTsIRqaKs",
@@ -119,7 +133,7 @@ window.VIDEOS = [
   "era": "고전",
   "question": "궁녀에게 사랑은 왜 ‘죄’가 되었을까?",
   "date": "2026-11-02",
-  "order": 7
+  "order": 8
  },
  {
   "id": "Tw4Zc7_bwpE",
@@ -135,7 +149,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "비 오는 날, 임 씨는 왜 ‘가리봉동’에 가야 할까?",
   "date": "2026-10-29",
-  "order": 8
+  "order": 9
  },
  {
   "id": "cmUxBRCG3Z4",
@@ -151,7 +165,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "그는 왜 이 시대를 ‘태평천하’라 했을까?",
   "date": "2026-10-24",
-  "order": 9
+  "order": 10
  },
  {
   "id": "TcRlHCwzcYY",
@@ -165,7 +179,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-22",
-  "order": 10
+  "order": 11
  },
  {
   "id": "C9d0M3sd4rc",
@@ -181,7 +195,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "노인들은 왜 ‘복덕방’에 모였을까?",
   "date": "2026-10-22",
-  "order": 11
+  "order": 12
  },
  {
   "id": "oxoU-mZkmaw",
@@ -195,7 +209,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 12
+  "order": 13
  },
  {
   "id": "yyNu8QSziqs",
@@ -209,7 +223,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 13
+  "order": 14
  },
  {
   "id": "23KeKT2mAsw",
@@ -223,7 +237,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 14
+  "order": 15
  },
  {
   "id": "gQ6XdnwXW_4",
@@ -237,7 +251,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 15
+  "order": 16
  },
  {
   "id": "PweR9-IDNU4",
@@ -251,7 +265,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 16
+  "order": 17
  },
  {
   "id": "tuBqZbLOG4s",
@@ -265,7 +279,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-20",
-  "order": 17
+  "order": 18
  },
  {
   "id": "dx5XUfIEE9Q",
@@ -279,7 +293,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-20",
-  "order": 18
+  "order": 19
  },
  {
   "id": "T3iKwJLTFfk",
@@ -293,7 +307,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-20",
-  "order": 19
+  "order": 20
  },
  {
   "id": "C0uDh_sw9To",
@@ -307,7 +321,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-20",
-  "order": 20
+  "order": 21
  },
  {
   "id": "HrgMzTf0EgQ",
@@ -321,7 +335,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-19",
-  "order": 21
+  "order": 22
  },
  {
   "id": "SQrdFf-0vyE",
@@ -335,7 +349,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-19",
-  "order": 22
+  "order": 23
  },
  {
   "id": "JdR1LpO97Us",
@@ -349,7 +363,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-19",
-  "order": 23
+  "order": 24
  },
  {
   "id": "DYkFu9zNgIA",
@@ -365,7 +379,7 @@ window.VIDEOS = [
   "era": "고전",
   "question": "산 사람과 죽은 이의 사랑, 왜 ‘전기’ 소설일까?",
   "date": "2026-10-16",
-  "order": 24
+  "order": 25
  },
  {
   "id": "yHfPCgnsQXg",
@@ -381,7 +395,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "왜 그는 조선을 ‘무덤’이라 불렀을까?",
   "date": "2026-10-16",
-  "order": 25
+  "order": 26
  },
  {
   "id": "kOXh-YaFYSg",
@@ -398,7 +412,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "노인들은 왜 ‘복덕방’에 모였을까?",
   "date": "2026-10-14",
-  "order": 26
+  "order": 27
  },
  {
   "id": "zLUC8RAoCGw",
@@ -415,7 +429,7 @@ window.VIDEOS = [
   "era": "고전",
   "question": null,
   "date": "2026-07-20",
-  "order": 27
+  "order": 28
  },
  {
   "id": "VUBExpz0hco",
@@ -430,6 +444,6 @@ window.VIDEOS = [
   "work": null,
   "hidden": true,
   "date": "2026-07-14",
-  "order": 28
+  "order": 29
  }
 ];
