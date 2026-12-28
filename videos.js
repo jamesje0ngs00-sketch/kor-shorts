@@ -1,5 +1,19 @@
 window.VIDEOS = [
  {
+  "id": "nFzYw5XxDBA",
+  "raw": "친아들을 바쳐 본처를 내쫓은 첩 | 고전소설 사씨남정기 2편",
+  "type": null,
+  "title": "친아들을 바쳐 본처를 내쫓은 첩 | 고전소설 사씨남정기 2편",
+  "field": null,
+  "source": null,
+  "exam": null,
+  "items": null,
+  "author": null,
+  "work": null,
+  "date": "2026-12-28",
+  "order": 0
+ },
+ {
   "id": "beNLYL3F2C4",
   "raw": "첩을 들인 날, 비극이 시작됐다 | 고전소설 사씨남정기 1편",
   "type": null,
@@ -11,7 +25,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-28",
-  "order": 0
+  "order": 1
  },
  {
   "id": "5jRUG4D5v3M",
@@ -25,7 +39,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-25",
-  "order": 1
+  "order": 2
  },
  {
   "id": "cGvHxFKceVk",
@@ -39,7 +53,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-25",
-  "order": 2
+  "order": 3
  },
  {
   "id": "JDrHPhCCkeE",
@@ -53,7 +67,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-24",
-  "order": 3
+  "order": 4
  },
  {
   "id": "enCPdr9ZjK8",
@@ -67,7 +81,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-24",
-  "order": 4
+  "order": 5
  },
  {
   "id": "62qxWeaklR0",
@@ -81,7 +95,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-23",
-  "order": 5
+  "order": 6
  },
  {
   "id": "85_oFiXOzAY",
@@ -95,7 +109,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-23",
-  "order": 6
+  "order": 7
  },
  {
   "id": "FYkqY7xsuhc",
@@ -109,7 +123,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-23",
-  "order": 7
+  "order": 8
  },
  {
   "id": "-r7ijW53gjo",
@@ -123,7 +137,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-23",
-  "order": 8
+  "order": 9
  },
  {
   "id": "in7AzgOgQJQ",
@@ -137,7 +151,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-23",
-  "order": 9
+  "order": 10
  },
  {
   "id": "vXTkLsCXTCc",
@@ -151,7 +165,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-23",
-  "order": 10
+  "order": 11
  },
  {
   "id": "NKPZs2vD8Ok",
@@ -165,7 +179,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-07",
-  "order": 11
+  "order": 12
  },
  {
   "id": "xRggNWV_AUU",
@@ -179,7 +193,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-02",
-  "order": 12
+  "order": 13
  },
  {
   "id": "GDpwrzREvzQ",
@@ -193,7 +207,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-12-01",
-  "order": 13
+  "order": 14
  },
  {
   "id": "4XuosDrck1U",
@@ -208,7 +222,7 @@ window.VIDEOS = [
   "work": null,
   "hidden": true,
   "date": "2026-11-30",
-  "order": 14
+  "order": 15
  },
  {
   "id": "uybGAE7tjqE",
@@ -223,7 +237,7 @@ window.VIDEOS = [
   "work": null,
   "hidden": true,
   "date": "2026-11-30",
-  "order": 15
+  "order": 16
  },
  {
   "id": "DizleRGCvYc",
@@ -239,7 +253,7 @@ window.VIDEOS = [
   "era": null,
   "question": null,
   "date": "2026-11-25",
-  "order": 16
+  "order": 17
  },
  {
   "id": "t9bSnGsSEJs",
@@ -253,7 +267,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-11-12",
-  "order": 17
+  "order": 18
  },
  {
   "id": "En-seeHE_cw",
@@ -269,7 +283,7 @@ window.VIDEOS = [
   "era": null,
   "question": null,
   "date": "2026-11-10",
-  "order": 18
+  "order": 19
  },
  {
   "id": "WNOM2LGDK4Q",
@@ -285,7 +299,7 @@ window.VIDEOS = [
   "era": null,
   "question": null,
   "date": "2026-11-04",
-  "order": 19
+  "order": 20
  },
  {
   "id": "AzgvfqYUCrE",
@@ -301,7 +315,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": null,
   "date": "2026-11-03",
-  "order": 20
+  "order": 21
  },
  {
   "id": "cQq8PIY0U-w",
@@ -315,7 +329,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-11-03",
-  "order": 21
+  "order": 22
  },
  {
   "id": "QCqu4rJJOjA",
@@ -329,7 +343,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-11-03",
-  "order": 22
+  "order": 23
  },
  {
   "id": "utDTsIRqaKs",
@@ -345,7 +359,7 @@ window.VIDEOS = [
   "era": "고전",
   "question": "궁녀에게 사랑은 왜 ‘죄’가 되었을까?",
   "date": "2026-11-02",
-  "order": 23
+  "order": 24
  },
  {
   "id": "Tw4Zc7_bwpE",
@@ -361,7 +375,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "비 오는 날, 임 씨는 왜 ‘가리봉동’에 가야 할까?",
   "date": "2026-10-29",
-  "order": 24
+  "order": 25
  },
  {
   "id": "cmUxBRCG3Z4",
@@ -377,7 +391,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "그는 왜 이 시대를 ‘태평천하’라 했을까?",
   "date": "2026-10-24",
-  "order": 25
+  "order": 26
  },
  {
   "id": "TcRlHCwzcYY",
@@ -391,7 +405,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-22",
-  "order": 26
+  "order": 27
  },
  {
   "id": "C9d0M3sd4rc",
@@ -407,7 +421,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "노인들은 왜 ‘복덕방’에 모였을까?",
   "date": "2026-10-22",
-  "order": 27
+  "order": 28
  },
  {
   "id": "oxoU-mZkmaw",
@@ -421,7 +435,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 28
+  "order": 29
  },
  {
   "id": "yyNu8QSziqs",
@@ -435,7 +449,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 29
+  "order": 30
  },
  {
   "id": "23KeKT2mAsw",
@@ -449,7 +463,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 30
+  "order": 31
  },
  {
   "id": "gQ6XdnwXW_4",
@@ -463,7 +477,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 31
+  "order": 32
  },
  {
   "id": "PweR9-IDNU4",
@@ -477,7 +491,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-21",
-  "order": 32
+  "order": 33
  },
  {
   "id": "tuBqZbLOG4s",
@@ -491,7 +505,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-20",
-  "order": 33
+  "order": 34
  },
  {
   "id": "dx5XUfIEE9Q",
@@ -505,7 +519,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-20",
-  "order": 34
+  "order": 35
  },
  {
   "id": "T3iKwJLTFfk",
@@ -519,7 +533,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-20",
-  "order": 35
+  "order": 36
  },
  {
   "id": "C0uDh_sw9To",
@@ -533,7 +547,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-20",
-  "order": 36
+  "order": 37
  },
  {
   "id": "HrgMzTf0EgQ",
@@ -547,7 +561,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-19",
-  "order": 37
+  "order": 38
  },
  {
   "id": "SQrdFf-0vyE",
@@ -561,7 +575,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-19",
-  "order": 38
+  "order": 39
  },
  {
   "id": "JdR1LpO97Us",
@@ -575,7 +589,7 @@ window.VIDEOS = [
   "author": null,
   "work": null,
   "date": "2026-10-19",
-  "order": 39
+  "order": 40
  },
  {
   "id": "DYkFu9zNgIA",
@@ -591,7 +605,7 @@ window.VIDEOS = [
   "era": "고전",
   "question": "산 사람과 죽은 이의 사랑, 왜 ‘전기’ 소설일까?",
   "date": "2026-10-16",
-  "order": 40
+  "order": 41
  },
  {
   "id": "yHfPCgnsQXg",
@@ -607,7 +621,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "왜 그는 조선을 ‘무덤’이라 불렀을까?",
   "date": "2026-10-16",
-  "order": 41
+  "order": 42
  },
  {
   "id": "kOXh-YaFYSg",
@@ -624,7 +638,7 @@ window.VIDEOS = [
   "era": "현대",
   "question": "노인들은 왜 ‘복덕방’에 모였을까?",
   "date": "2026-10-14",
-  "order": 42
+  "order": 43
  },
  {
   "id": "zLUC8RAoCGw",
@@ -641,7 +655,7 @@ window.VIDEOS = [
   "era": "고전",
   "question": null,
   "date": "2026-07-20",
-  "order": 43
+  "order": 44
  },
  {
   "id": "VUBExpz0hco",
@@ -656,6 +670,6 @@ window.VIDEOS = [
   "work": null,
   "hidden": true,
   "date": "2026-07-14",
-  "order": 44
+  "order": 45
  }
 ];
